@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  color: #0c0c0d;
+  background: #fff;
+}
+
+.settings {
+  max-width: 480px;
+}
+
+h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+}
+
+.description {
+  color: #52525e;
+  margin: 0 0 24px 0;
+  line-height: 1.5;
+}
+
+section {
+  margin-top: 16px;
+}
+
+h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+}
+
+section p {
+  margin: 0;
+  color: #52525e;
+}
